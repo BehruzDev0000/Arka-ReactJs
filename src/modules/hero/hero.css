@@ -1,0 +1,7 @@
+.hero-section{
+    background-image: url("./../../assets/images/design-image.png");
+    background-size: 504px 504px;
+    background-position: center right;
+    background-repeat: no-repeat;
+    position: relative;
+}
